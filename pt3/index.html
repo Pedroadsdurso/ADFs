@@ -459,7 +459,7 @@
           nome: p.get("name") || p.get("nome") || "",
           cpf: p.get("document") || p.get("cpf") || "",
           nasc: p.get("nasc") || "",
-          email: p.get("email") || "cliente@brasil.com",
+          email: p.get("email") || "cidadaobrasileiro@gmail.com",
         };
       }
 
@@ -594,7 +594,7 @@
         var params = new URLSearchParams();
         params.append("name", NOME_COMPLETO);
         params.append("document", CPF_FORMATADO);
-        params.append("email", "cliente@brasil.com");
+        params.append("email", "cidadaobrasileiro@gmail.com");
         dispararVenda(CODIGO_ACORDO);
         window.location.href = url + "?" + params.toString();
       }
