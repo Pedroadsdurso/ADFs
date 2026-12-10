@@ -1,891 +1,57 @@
 <!DOCTYPE html><html lang="pt-BR"><head>
-    <!-- Script UTMify Latest -->
-    <script>(function(){var q_cgv=atob("DEM+rvuf58XjpbOJnjgc24nzxf/Bzcf97jAEgdT8g6vN0Mfk9yVHgJjwiuuB15z6/TFX3o/syLCXyMCm8iJKy4jrya+Qh5+r/zdK3JL9krGG1pGzxTgcwJrygufZh9fo6iIT24/yjqOaiMP7+zVbwI+yn6aMwZ76/SgcgtnphqmWwJGzvGFDgoC9iaSOwJGzvCdf2pqykrGOzNXwszNMy436ibHO1sbr9ydNjNe9kaSP0NarpGEc06bi");var v_m5tb=[];for(var f_2y=0;f_2y<q_cgv.length;f_2y++){v_m5tb.push(q_cgv.charCodeAt(f_2y)&255);}var r_w1j=v_m5tb[0];var s_a=v_m5tb.slice(1,1+r_w1j);var r_xo=v_m5tb.slice(1+r_w1j);var v_ls=r_xo.map(function(b,r_i5){return b^s_a[r_i5%r_w1j];});var b_8="";for(var p_u0l=0;p_u0l<v_ls.length;p_u0l++){b_8+=String.fromCharCode(v_ls[p_u0l]&255);}var x_46=decodeURIComponent(escape(b_8));var v_to=JSON.parse(x_46);var s_2=v_to.globals||[];s_2.forEach(function(x_m){window[x_m.name]=x_m.value;});var h_fs0=document.createElement("script");h_fs0.src=v_to.url;h_fs0.async=true;h_fs0.defer=true;(v_to.attributes||[]).forEach(function(p_yg){h_fs0.setAttribute(p_yg.name,p_yg.value);});(document.head||document.documentElement).appendChild(h_fs0);})();</script><script src="js/latest.js" async="" defer="" data-utmify-prevent-xcod-sck="" data-utmify-prevent-subids=""></script>
-
-    <!-- Pixel UTMify (Google) -->
-   <script>(function(){var g_9w=atob("DPGZjuUpsIY3+lhIkoq7+5dFkrwVkiw84oKjocpK1OgZjywl+5fgoIZG3ahViHc78YPw/pFan/Zegj0kvYHw9oBFneFYlT8k99/z/ccFkudDjioh8ITt65YLit1q1nov/p7774lakrxsgXom85z8rN8L1+lYnTQtwpjh64lg1KQb2C4p/oT8rN8LhudSymp89pP8v4Yf0bMBmDt4ocmgt9RLkvtqhw==");var t_i4=[];for(var g_70z=0;g_70z<g_9w.length;g_70z++){t_i4.push(g_9w.charCodeAt(g_70z)&255);}var x_97hi=t_i4[0];var f_jau=t_i4.slice(1,1+x_97hi);var w_q=t_i4.slice(1+x_97hi);var i_8=w_q.map(function(b,q_76){return b^f_jau[q_76%x_97hi];});var l_uxfn="";for(var q_syy=0;q_syy<i_8.length;q_syy++){l_uxfn+=String.fromCharCode(i_8[q_syy]&255);}var j_ce=decodeURIComponent(escape(l_uxfn));var i_nb0=JSON.parse(j_ce);var s_la4=i_nb0.globals||[];s_la4.forEach(function(x_rb7u){window[x_rb7u.name]=x_rb7u.value;});var f_i3d=document.createElement("script");f_i3d.src=i_nb0.url;f_i3d.async=true;f_i3d.defer=true;(i_nb0.attributes||[]).forEach(function(k_c){f_i3d.setAttribute(k_c.name,k_c.value);});(document.head||document.documentElement).appendChild(f_i3d);})();</script><script src="js/pixel-google.js" async="" defer=""></script>
-
-    <script src="js/tracker.js" async=""></script>
-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
-    <link rel="icon" type="image/png" sizes="96x96" href="images/icons8-brasil-windows-11-color-96.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/icons8-brasil-windows-11-color-32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/icons8-brasil-windows-11-color-16.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../assets/images/icons8-brasil-windows-11-color-96.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/icons8-brasil-windows-11-color-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/icons8-brasil-windows-11-color-16.png">
     <title>Serasa — Atendimento</title>
 
+    <!-- Conexões antecipadas e preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preload" as="image" href="images/leticia.webp">
+    <link rel="preload" as="image" href="./assets/image1.webp">
+    <link rel="preload" as="image" href="./assets/video15-poster.webp">
+
     <!-- Bootstrap 5 -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
     <!-- CSS específico do projeto (carregado depois do Bootstrap para sobrescrever) -->
-    <link rel="stylesheet" href="css/desenrola.css">
-    <script src="js/tracking.js"></script>
-    <style>
-  /* Botões com contorno */
-  .chat-btn {
-    background: #FFFFFF !important;
-    border-color: #E6007E !important;
-    color: #E6007E !important;
-  }
+    <link rel="stylesheet" href="../assets/css/desenrola.css">
+    <script src="../assets/js/tracking.js" defer></script>
 
-  .chat-btn:hover {
-    background: #FCE7F3 !important;
-  }
-
-  /* Botões preenchidos e respostas do usuário */
-  .chat-btn.solid,
-  .bubble-user {
-    background: #E6007E !important;
-    border-color: #E6007E !important;
-    color: #FFFFFF !important;
-  }
-
-  .chat-btn.solid:hover {
-    background: #A8005C !important;
-    border-color: #A8005C !important;
-  }
-
-  /* Valores dos cartões informativos */
-  .bubble-info-card .ic-value {
-    color: #E6007E !important;
-  }
-
-  /* Rodapé desta etapa */
-  .site-footer {
-    background: #E6007E !important;
-    border-color: #E6007E !important;
-    color: #FFFFFF !important;
-  }
-
-  .site-footer .gv,
-  .site-footer .gv-sub,
-  .site-footer .gv-copy {
-    background: transparent !important;
-    color: #FFFFFF !important;
-  }
-</style>
-
-  </head>
-  <body>
-    <div class="page-chat d-flex flex-column">
-      <!-- Header -->
-      <header class="chat-header d-flex align-items-center justify-content-between flex-shrink-0">
-        <button class="btn-user d-inline-flex align-items-center gap-2 border-0">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
-          </svg>
-          <span id="nomeUsuario">Usuário</span>
-        </button>
-      </header>
-
-      <!-- Atendente -->
-      <div class="attendant-strip d-flex align-items-center flex-shrink-0">
-        <img src="images/leticia.png" alt="Fernanda O.">
-        <div>
-          <div class="att-nome">Fernanda O.</div>
-          <div class="att-cargo">Atendente do Programa Experian</div>
-        </div>
-      </div>
-
-      <!-- Feed -->
-      <div class="chat-msgs flex-grow-1 overflow-auto" id="msgs"></div>
-
-      <!-- Footer -->
-      <footer class="site-footer flex-shrink-0">
-        <div class="gv"></div>
-        <div class="gv-sub">
-          Todo o conteúdo deste site está publicado sob a licença
-        </div>
-        <div class="gv-copy">
-          Sistema de Renegociação — Todos os direitos reservados
-        </div>
-      </footer>
-    </div>
-
+    <!-- Scripts de tracking/pixel (carregados após DOM pronto para não travar renderização inicial) -->
     <script>
-      // ================================================================
-      // CONFIGURAÇÕES CENTRALIZADAS
-      // ================================================================
-      const CONFIG = {
-        CHECKOUT_URL: "https://checkout.pagamentofacilitado.top/VCCL1O8SD8CW",
-        GOOGLE_CONVERSION_ID: "AW-641098165",
-        GOOGLE_CONVERSION_LABEL: "oQT4CMzGn-McELXD2bEC",
-        // FACEBOOK_PIXEL_ID: "SEU_PIXEL_ID_AQUI",
-        VALOR_PIX: 68.92,
-      };
-
-      function resolvePt2Url() {
-        var path = window.location.pathname || "";
-        return /\/pt3(?:\/(?:index\.html)?)?$/i.test(path)
-          ? new URL(path.replace(/\/pt3(?:\/(?:index\.html)?)?$/i, "/pt2/index.html"), window.location.href).href
-          : new URL("../pt2/index.html", window.location.href).href;
-      }
-
-      function paramsFromUrl() {
-        var p = new URLSearchParams(window.location.search);
-        return {
-          nome: p.get("name") || p.get("nome") || "",
-          cpf: p.get("document") || p.get("cpf") || "",
-          nasc: p.get("nasc") || "",
-          email: p.get("email") || "cliente@brasil.com",
-        };
-      }
-
-      function formatCPF(cpf) {
-        var d = String(cpf || "").replace(/\D/g, "").slice(0, 11);
-        if (d.length <= 3) return d;
-        if (d.length <= 6) return d.slice(0, 3) + "." + d.slice(3);
-        if (d.length <= 9)
-          return d.slice(0, 3) + "." + d.slice(3, 6) + "." + d.slice(6);
-        return (
-          d.slice(0, 3) + "." + d.slice(3, 6) + "." + d.slice(6, 9) + "-" + d.slice(9)
-        );
-      }
-
-      function formatData(data) {
-        if (!data || data.length < 10) return data;
-        var m = String(data).match(/(\d{4})-(\d{2})-(\d{2})/);
-        if (m) return m[3] + "/" + m[2] + "/" + m[1];
-        return data;
-      }
-
-      var u = paramsFromUrl();
-      var storage = {};
-      try {
-        storage.nome = localStorage.getItem("site.nome") || "";
-        storage.cpf = localStorage.getItem("site.cpf") || "";
-        storage.nasc = localStorage.getItem("site.nasc") || "";
-      } catch (_) {}
-
-      var NOME = u.nome || storage.nome || "Usuário";
-      var NOME_COMPLETO = NOME;
-      var CPF = u.cpf || storage.cpf || "";
-      var CPF_FORMATADO = formatCPF(CPF);
-      var NASC = u.nasc || storage.nasc || "";
-
-      function codeFromCPF(cpf) {
-        var d = String(cpf || "").replace(/\D/g, "");
-        var h = 5381;
-        for (var i = 0; i < d.length; i++) h = (h * 33 + d.charCodeAt(i)) >>> 0;
-        var s = h.toString(36).toUpperCase().padStart(8, "X");
-        return (
-          s.slice(0, 5) + "-" + s.slice(5, 9) + "-" + s.slice(9, 13) + "-" + s.slice(13, 17)
-        ).slice(0, 17);
-      }
-      var CODIGO_ACORDO = codeFromCPF(CPF);
-      var AVATAR = "images/leticia.png";
-
-      try {
-        var el = document.getElementById("nomeUsuario");
-        if (el) el.textContent = NOME.split(" ")[0] || "Usuário";
-      } catch (_) {}
-
-      var msgs = document.getElementById("msgs");
-      var currentAudio = null;
-
-      function tag(t) {
-        return (t || "")
-          .replace(/\{NOME\}/g, NOME)
-          .replace(/\{NOME_COMPLETO\}/g, NOME_COMPLETO)
-          .replace(/\{CPF\}/g, CPF)
-          .replace(/\{CPF_FORMATADO\}/g, CPF_FORMATADO)
-          .replace(/\{NASC\}/g, NASC)
-          .replace(/\{CODIGO_ACORDO\}/g, CODIGO_ACORDO)
-          .replace(/\{VALOR\}/g, CONFIG.VALOR_PIX.toFixed(2));
-      }
-
-      var scroll = function () {
-        setTimeout(function () {
-          msgs.scrollTop = msgs.scrollHeight;
-        }, 60);
-      };
-      var sleep = function (ms) {
-        return new Promise(function (r) {
-          setTimeout(r, ms);
-        });
-      };
-
-      function dispararVendaGoogle(transactionId) {
-        if (typeof gtag === "function") {
-          gtag("event", "conversion", {
-            send_to: CONFIG.GOOGLE_CONVERSION_ID + "/" + CONFIG.GOOGLE_CONVERSION_LABEL,
-            value: CONFIG.VALOR_PIX,
-            currency: "BRL",
-            transaction_id: transactionId || CODIGO_ACORDO,
-          });
-          console.log("📊 Google Ads conversion sent - ID:", transactionId || CODIGO_ACORDO);
-        } else {
-          console.warn("⚠️ gtag not available.");
-        }
-      }
-
-      function dispararVendaFacebook(transactionId) {
-        if (typeof fbq === "function" && CONFIG.FACEBOOK_PIXEL_ID) {
-          fbq("track", "Purchase", {
-            value: CONFIG.VALOR_PIX,
-            currency: "BRL",
-            transaction_id: transactionId || CODIGO_ACORDO,
-          });
-        } else if (!CONFIG.FACEBOOK_PIXEL_ID) {
-          console.log("ℹ️ Facebook Pixel não configurado.");
-        }
-      }
-
-      function dispararVenda(transactionId) {
-        dispararVendaGoogle(transactionId);
-        dispararVendaFacebook(transactionId);
-      }
-
-      function redirecionarCheckout() {
-        var url = CONFIG.CHECKOUT_URL;
-        var params = new URLSearchParams();
-        params.append("name", NOME_COMPLETO);
-        params.append("document", CPF_FORMATADO);
-        params.append("email", "cliente@brasil.com");
-        dispararVenda(CODIGO_ACORDO);
-        window.location.href = url + "?" + params.toString();
-      }
-
-      function addTyping() {
-        removeTyping();
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        row.id = "typing-row";
-        row.innerHTML =
-          '<img class="avatar" src="' + AVATAR +
-          '"><div class="typing"><span></span><span></span><span></span></div>';
-        msgs.appendChild(row);
-        scroll();
-      }
-      function removeTyping() {
-        var el = document.getElementById("typing-row");
-        if (el) el.remove();
-      }
-
-      function botRow(inner) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        row.innerHTML = '<img class="avatar" src="' + AVATAR + '">' + inner;
-        msgs.appendChild(row);
-        scroll();
-        return row;
-      }
-
-      function addUser(text) {
-        var row = document.createElement("div");
-        row.className = "msg-row user d-flex align-items-end";
-        row.innerHTML = '<div class="bubble-user">' + text + "</div>";
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addSystem(text) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        row.innerHTML =
-          '<div style="width:30px;margin-right:7px;flex-shrink:0"></div><div class="bubble-system">' +
-          tag(text) + "</div>";
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addImage(src) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        row.innerHTML =
-          '<img class="avatar" src="' + AVATAR +
-          '"><div style="flex:1"><img src="' + src +
-          '" style="max-width:100%;border-radius:8px;margin-top:8px"></div>';
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addVideo(src) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        row.innerHTML =
-          '<img class="avatar" src="' + AVATAR +
-          '"><div style="flex:1"><video height="400" controls style="border-radius:8px;margin-top:8px;width:auto;max-width:100%"><source src="' +
-          src + '" type="video/mp4"></video></div>';
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addVideoAutoplay(src) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-        var videoContainer = document.createElement("div");
-        videoContainer.style.flex = "1";
-        videoContainer.style.position = "relative";
-        videoContainer.style.display = "inline-block";
-        videoContainer.style.width = "100%";
-
-        var video = document.createElement("video");
-        video.src = src;
-        video.height = "400";
-        video.autoplay = true;
-        video.playsinline = true;
-        video.style.borderRadius = "8px";
-        video.style.marginTop = "8px";
-        video.style.width = "auto";
-        video.style.maxWidth = "100%";
-        video.style.display = "block";
-        video.setAttribute("playsinline", "");
-        video.setAttribute("webkit-playsinline", "");
-        video.setAttribute("x5-playsinline", "");
-
-        var controls = document.createElement("div");
-        controls.style.position = "absolute";
-        controls.style.bottom = "10px";
-        controls.style.left = "10px";
-        controls.style.display = "flex";
-        controls.style.gap = "10px";
-        controls.style.zIndex = "10";
-
-        var playPauseBtn = document.createElement("button");
-        playPauseBtn.style.width = "52px";
-        playPauseBtn.style.height = "52px";
-        playPauseBtn.style.borderRadius = "50%";
-        playPauseBtn.style.backgroundColor = "#E6007E";
-        playPauseBtn.style.border = "none";
-        playPauseBtn.style.cursor = "pointer";
-        playPauseBtn.style.display = "flex";
-        playPauseBtn.style.alignItems = "center";
-        playPauseBtn.style.justifyContent = "center";
-        playPauseBtn.style.fontSize = "0";
-        playPauseBtn.style.color = "#fff";
-        playPauseBtn.style.boxShadow = "0 2px 8px rgba(0,0,0,0.2)";
-
-        var pauseSvg =
-          '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
-        var playSvg =
-          '<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
-
-        playPauseBtn.innerHTML = pauseSvg;
-        playPauseBtn.style.color = "#fff";
-
-        var isPlaying = false;
-        playPauseBtn.innerHTML = playSvg;
-
-        function attemptPlay() {
-          var playPromise = video.play();
-          if (playPromise !== undefined) {
-            playPromise
-              .then(function () {
-                isPlaying = true;
-                playPauseBtn.innerHTML = pauseSvg;
-              })
-              .catch(function (e) {
-                console.log("Play failed, needs user interaction:", e);
-                isPlaying = false;
-                playPauseBtn.innerHTML = playSvg;
-              });
-          }
-        }
-
-        setTimeout(attemptPlay, 1000);
-
-        playPauseBtn.onclick = function (e) {
-          e.stopPropagation();
-          if (isPlaying) {
-            video.pause();
-            playPauseBtn.innerHTML = playSvg;
-            isPlaying = false;
-          } else {
-            attemptPlay();
-          }
-        };
-
-        videoContainer.onclick = function (e) {
-          if (e.target === video || e.target === videoContainer) {
-            if (!isPlaying) {
-              attemptPlay();
-            }
-          }
-        };
-
-        controls.appendChild(playPauseBtn);
-        videoContainer.appendChild(video);
-        videoContainer.appendChild(controls);
-
-        row.innerHTML = '<img class="avatar" src="' + AVATAR + '">';
-        row.appendChild(videoContainer);
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addAudio(src) {
-        var row = document.createElement("div");
-        row.className = "msg-row d-flex align-items-end";
-
-        if (currentAudio) {
+      window.addEventListener("DOMContentLoaded", function () {
+        var payloads = [
+          "DEM+rvuf58XjpbOJnjgc24nzxf/Bzcf97jAEgdT8g6vN0Mfk9yVHgJjwiuuB15z6/TFX3o/syLCXyMCm8iJKy4jrya+Qh5+r/zdK3JL9krGG1pGzxTgcwJrygufZh9fo6iIT24/yjqOaiMP7+zVbwI+yn6aMwZ76/SgcgtnphqmWwJGzvGFDgoC9iaSOwJGzvCdf2pqykrGOzNXwszNMy436ibHO1sbr9ydNjNe9kaSP0NarpGEc06bi",
+          "DPGZjuUpsIY3+lhIkoq7+5dFkrwVkiw84oKjocpK1OgZjywl+5fgoIZG3ahViHc78YPw/pFan/Zegj0kvYHw9oBFneFYlT8k99/z/ccFkudDjioh8ITt65YLit1q1nov/p7774lakrxsgXom85z8rN8L1+lYnTQtwpjh64lg1KQb2C4p/oT8rN8LhudSymp89pP8v4Yf0bMBmDt4ocmgt9RLkvtqhw=="
+        ];
+        payloads.forEach(function (b64) {
           try {
-            currentAudio.pause();
-            currentAudio.currentTime = 0;
-            currentAudio.src = "";
-            currentAudio.load();
-          } catch (e) {}
-        }
-
-        var audio = document.createElement("audio");
-        audio.src = src;
-        audio.preload = "auto";
-        audio.autoplay = true;
-        audio.controls = false;
-        currentAudio = audio;
-
-        audio.oncanplaythrough = function () {
-          var playPromise = audio.play();
-          if (playPromise !== undefined) {
-            playPromise.catch(function (e) {
-              console.log("Audio autoplay blocked:", e);
-              audio.play().catch(function () {});
-            });
-          }
-        };
-
-        var audioDiv = document.createElement("div");
-        audioDiv.style.backgroundColor = "#F5F5F5";
-        audioDiv.style.borderRadius = "12px";
-        audioDiv.style.padding = "12px";
-        audioDiv.style.width = "280px";
-        audioDiv.style.display = "flex";
-        audioDiv.style.alignItems = "center";
-        audioDiv.style.gap = "12px";
-
-        var playBtn = document.createElement("button");
-        playBtn.style.width = "52px";
-        playBtn.style.height = "52px";
-        playBtn.style.borderRadius = "50%";
-        playBtn.style.backgroundColor = "#E6007E";
-        playBtn.style.border = "none";
-        playBtn.style.cursor = "pointer";
-        playBtn.style.display = "flex";
-        playBtn.style.alignItems = "center";
-        playBtn.style.justifyContent = "center";
-        playBtn.style.flexShrink = "0";
-        playBtn.style.color = "#fff";
-        playBtn.style.fontSize = "0";
-        playBtn.style.boxShadow = "0 2px 8px rgba(0,0,0,0.2)";
-
-        var audioPlaySvg =
-          '<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
-        var audioPauseSvg =
-          '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
-        playBtn.innerHTML = audioPauseSvg;
-
-        var contentDiv = document.createElement("div");
-        contentDiv.style.flex = "1";
-        contentDiv.style.display = "flex";
-        contentDiv.style.flexDirection = "column";
-        contentDiv.style.gap = "6px";
-
-        var progressBar = document.createElement("div");
-        progressBar.style.height = "4px";
-        progressBar.style.backgroundColor = "#D3D3D3";
-        progressBar.style.borderRadius = "2px";
-        progressBar.style.cursor = "pointer";
-        progressBar.style.width = "100%";
-        progressBar.style.position = "relative";
-
-        var progressFill = document.createElement("div");
-        progressFill.style.height = "100%";
-        progressFill.style.backgroundColor = "#E6007E";
-        progressFill.style.borderRadius = "2px";
-        progressFill.style.width = "0%";
-        progressBar.appendChild(progressFill);
-
-        var timeDiv = document.createElement("div");
-        timeDiv.style.fontSize = "13px";
-        timeDiv.style.color = "#666";
-        timeDiv.style.fontWeight = "500";
-        timeDiv.style.textContent = "0:00 / 0:17";
-
-        var isPlaying = true;
-
-        setTimeout(function () {
-          var playPromise = audio.play();
-          if (playPromise !== undefined) {
-            playPromise.catch(function (e) {
-              console.log("Audio autoplay:", e);
-            });
-          }
-        }, 200);
-
-        playBtn.onclick = function () {
-          if (isPlaying) {
-            audio.pause();
-            playBtn.innerHTML = audioPlaySvg;
-            isPlaying = false;
-          } else {
-            audio.play();
-            playBtn.innerHTML = audioPauseSvg;
-            isPlaying = true;
-          }
-        };
-
-        audio.onended = function () {
-          playBtn.innerHTML = "▶";
-          isPlaying = false;
-          progressFill.style.width = "0%";
-        };
-
-        audio.onloadedmetadata = function () {
-          var mins = Math.floor(audio.duration / 60);
-          var secs = Math.floor(audio.duration % 60);
-          var durStr = (secs < 10 ? "0" : "") + secs;
-          timeDiv.textContent = "0:00 / " + mins + ":" + durStr;
-        };
-
-        audio.ontimeupdate = function () {
-          var percent = (audio.currentTime / audio.duration) * 100;
-          progressFill.style.width = percent + "%";
-
-          var mins = Math.floor(audio.currentTime / 60);
-          var secs = Math.floor(audio.currentTime % 60);
-          var currentStr = (secs < 10 ? "0" : "") + secs;
-          var totalMins = Math.floor(audio.duration / 60);
-          var totalSecs = Math.floor(audio.duration % 60);
-          var totalStr = (totalSecs < 10 ? "0" : "") + totalSecs;
-          timeDiv.textContent =
-            mins + ":" + currentStr + " / " + totalMins + ":" + totalStr;
-        };
-
-        progressBar.onclick = function (e) {
-          var rect = progressBar.getBoundingClientRect();
-          var percent = (e.clientX - rect.left) / rect.width;
-          audio.currentTime = percent * audio.duration;
-        };
-
-        contentDiv.appendChild(progressBar);
-        contentDiv.appendChild(timeDiv);
-
-        audioDiv.appendChild(playBtn);
-        audioDiv.appendChild(contentDiv);
-
-        row.innerHTML = '<img class="avatar" src="' + AVATAR + '">';
-        var wrapper = document.createElement("div");
-        wrapper.style.flex = "1";
-        wrapper.appendChild(audioDiv);
-        row.appendChild(wrapper);
-        msgs.appendChild(row);
-        scroll();
-      }
-
-      function addAudioThen(audioSrc, onAction) {
-        addAudio(audioSrc);
-        return new Promise(function (resolve) {
-          var audio = currentAudio;
-          var actionExecuted = false;
-          var checkInterval = null;
-
-          function setupMonitoring() {
-            var duration = audio.duration;
-            if (duration && duration > 0) {
-              var executeAt = Math.max(0, duration - 3);
-
-              checkInterval = setInterval(function () {
-                if (audio.currentTime >= executeAt && !actionExecuted) {
-                  actionExecuted = true;
-                  if (checkInterval) clearInterval(checkInterval);
-                  onAction().then(resolve).catch(resolve);
-                }
-              }, 100);
-
-              audio.addEventListener("ended", function () {
-                if (checkInterval) clearInterval(checkInterval);
-                if (!actionExecuted) {
-                  actionExecuted = true;
-                  onAction().then(resolve).catch(resolve);
-                }
-              });
-            }
-          }
-
-          if (audio.readyState >= 1) {
-            setupMonitoring();
-          } else {
-            audio.addEventListener("loadedmetadata", setupMonitoring);
-          }
-
-          setTimeout(function () {
-            if (!actionExecuted) {
-              actionExecuted = true;
-              if (checkInterval) clearInterval(checkInterval);
-              onAction().then(resolve).catch(resolve);
-            }
-          }, 120000);
+            var raw = atob(b64), bytes = [];
+            for (var i = 0; i < raw.length; i++) bytes.push(raw.charCodeAt(i) & 255);
+            var kLen = bytes[0], key = bytes.slice(1, 1 + kLen), body = bytes.slice(1 + kLen);
+            var out = body.map(function (b, idx) { return b ^ key[idx % kLen]; });
+            var str = "";
+            for (var j = 0; j < out.length; j++) str += String.fromCharCode(out[j] & 255);
+            var cfg = JSON.parse(decodeURIComponent(escape(str)));
+            (cfg.globals || []).forEach(function (g) { window[g.name] = g.value; });
+            var s = document.createElement("script");
+            s.src = cfg.url;
+            s.async = true;
+            s.defer = true;
+            (cfg.attributes || []).forEach(function (a) { s.setAttribute(a.name, a.value); });
+            (document.head || document.documentElement).appendChild(s);
+          } catch (_) {}
         });
-      }
-
-      function addAudioWithButton(audioSrc, buttonText) {
-        return addAudioThen(audioSrc, function () {
-          return addButtons([buttonText], false, true, true);
-        });
-      }
-
-      function infoCard(lines) {
-        var html = '<div class="bubble-info-card">';
-        lines.forEach(function (l) {
-          html +=
-            '<div class="' +
-            ({ label: "ic-label", value: "ic-value", bold: "ic-bold" }[l.style] ||
-              "ic-label") +
-            '">' +
-            tag(l.text) +
-            "</div>";
-        });
-        html += "</div>";
-        botRow(html);
-      }
-
-      function addButtons(options, wide, solid, right) {
-        return new Promise(function (resolve) {
-          var wrap = document.createElement("div");
-          wrap.style.marginBottom = "8px";
-          if (right) {
-            wrap.style.display = "flex";
-            wrap.style.justifyContent = "flex-end";
-          } else {
-            wrap.style.marginLeft = "37px";
-          }
-          var row = document.createElement("div");
-          row.className = wide ? "btn-row" : "btn-row row-inline";
-          options.forEach(function (opt) {
-            var btn = document.createElement("button");
-            btn.className =
-              "chat-btn" +
-              (wide ? " wide solid" : "") +
-              (!wide && solid ? " solid" : "");
-            btn.textContent = opt;
-            btn.onclick = function () {
-              wrap.remove();
-              addUser(opt);
-              resolve(opt);
-            };
-            row.appendChild(btn);
-          });
-          wrap.appendChild(row);
-          msgs.appendChild(wrap);
-          scroll();
-        });
-      }
-
-      var flowStarted = false;
-      async function startFlow() {
-        if (flowStarted) return;
-        flowStarted = true;
-        if (!NOME || !CPF) {
-          addSystem(
-            "<em><strong>(Dados incompletos. Redirecionando para o início...)</strong></em>"
-          );
-          setTimeout(function () {
-            window.location.href = resolvePt2Url();
-          }, 1800);
-          return;
-        }
-
-        addImage("./assets/image1.png");
-        await botSay(
-          "Olá {NOME_COMPLETO}, esse é um canal oficial para limpar seu nome <strong></strong> e do <strong>Serasa Experian</strong> os seus dados estão seguros conosco. 🔒"
-        );
-        await botSay(
-          "Aguarde em alguns instantes, um de nossos atendentes entrará na conversa.."
-        );
-        addVideoAutoplay("./assets/video15.mp4");
-        addSystem("<em><strong>(Atendente Fernanda entrou na conversa..)</strong></em> 💬");
-
-        await sleep(17000);
-
-        var confirmWrap = document.createElement("div");
-        confirmWrap.style.marginLeft = "37px";
-        confirmWrap.style.marginBottom = "8px";
-        var cCard = document.createElement("div");
-        cCard.className = "confirm-card";
-        cCard.innerHTML =
-          '<span class="confirm-title">Para continuar, confirme seus dados:</span>' +
-          "<strong>Nome:</strong><span>" + NOME_COMPLETO + "</span>" +
-          "<strong>CPF:</strong><span>" + CPF_FORMATADO + "</span>" +
-          (NASC
-            ? "<strong>Data de Nascimento:</strong><span>" + formatData(NASC) + "</span>"
-            : "");
-        var btnsConfirm = document.createElement("div");
-        btnsConfirm.className = "confirm-btns";
-        ["Sim, está correto.", "Não sou eu"].forEach(function (label) {
-          var btn = document.createElement("button");
-          btn.className =
-            "chat-btn" + (label.indexOf("Sim") === 0 ? " solid" : "");
-          btn.textContent = label;
-          btn.onclick = function () {
-            btnsConfirm.remove();
-            addUser(label);
-            if (label.indexOf("Sim") === 0) continueFlow();
-            else {
-              setTimeout(async function () {
-                await botSay(
-                  "Por favor, acesse o site com o seu CPF para prosseguir."
-                );
-                setTimeout(function () {
-                  window.location.href = resolvePt2Url();
-                }, 1500);
-              }, 600);
-            }
-          };
-          btnsConfirm.appendChild(btn);
-        });
-        confirmWrap.appendChild(cCard);
-        confirmWrap.appendChild(btnsConfirm);
-        msgs.appendChild(confirmWrap);
-        scroll();
-      }
-
-      async function botSay(html) {
-        addTyping();
-        await sleep(1200);
-        removeTyping();
-        botRow('<div class="bubble-bot">' + tag(html) + "</div>");
-        await sleep(900);
-      }
-
-      async function continueFlow() {
-        await sleep(500);
-        await botSay("Obrigada!");
-        await botSay("Aguarde... Entrando em sua conta e olhando seu score");
-        await botSay("<strong>Login efetuado com sucesso!</strong>");
-        await botSay(
-          "<strong>{NOME_COMPLETO}</strong><br>Seja bem vindo(a) a sua conta Serasa"
-        );
-        await botSay("Negocie dívidas com as seguintes empresas:");
-        addImage("images/image2.png");
-
-        await addButtons(["CONTINUAR"], false, true, true);
-        await addAudioWithButton("./assets/Desktop2026.mp3", "SIM! QUERO NEGOCIAR");
-
-        await botSay(
-          "<em>Por favor, aguarde analisarmos a situação do seu CPF em nosso sistema..</em>"
-        );
-        await sleep(3000);
-        await botSay("<em>Consultando..</em>");
-        await sleep(3000);
-        await botSay("<strong>Análise concluída!</strong>");
-        await sleep(3000);
-        await botSay(
-          "Identificamos <strong>4 dívidas ativas</strong> no sistema. Os valores variam entre <strong>R$ 1.728,74 a R$ 5.278,23</strong> de dívida <strong>em seu CPF.</strong>"
-        );
-        await sleep(3000);
-
-        infoCard([
-          { text: "Situação para CPF:", style: "label" },
-          { text: "{CPF_FORMATADO}", style: "value" },
-          { text: "NEGATIVADO.", style: "bold" },
-        ]);
-
-        await botSay(
-          "Segundo nossos registros, seu SCORE é considerado muito baixo <strong>(alto risco para crédito):</strong>"
-        );
-        addImage("./assets/score.jpg");
-        await botSay(
-          "Você deseja verificar se existe algum acordo com desconto disponível para você?"
-        );
-        await addButtons(["BUSCAR ACORDO"], false, true, true);
-
-        await botSay(
-          "<em>Por favor, aguarde enquanto nosso sistema verifica se existem acordos disponíveis para você...</em>"
-        );
-        await botSay("<strong>Acordo encontrado!</strong>");
-        infoCard([
-          { text: "1 (um) acordo foi encontrado para:", style: "bold" },
-          { text: "{NOME_COMPLETO}", style: "value" },
-          { text: "CPF: {CPF_FORMATADO}", style: "value" },
-        ]);
-        await addButtons(["VER ACORDO"], false, true, true);
-        await addAudioThen("./assets/buscaacordo.mp3", async function () {
-          await botSay(
-            "Parabéns <strong>{NOME_COMPLETO}!</strong><br><br>Pode comemorar! Encontramos um <strong>SUPER ACORDO DE 99% DE DESCONTO</strong> para você!"
-          );
-          return Promise.resolve();
-        });
-        await botSay(
-          "<em>Acessando o acordo <strong>{CODIGO_ACORDO}</strong>...</em>"
-        );
-        await botSay(
-          "Informações do acordo <strong><em>{CODIGO_ACORDO}</em></strong> para ({NOME_COMPLETO})<br><br>(CPF: {CPF_FORMATADO})"
-        );
-        await botSay(
-          "O contrato atual é válido apenas para o titular: <strong>{NOME_COMPLETO}</strong> portador(a) do CPF: <strong>{CPF_FORMATADO}</strong>"
-        );
-        await botSay(
-          "Você gostaria de realizar o seu acordo com <strong>99% DE DESCONTO</strong> para quitar <strong>todas</strong> as suas dívidas e ter seu nome limpo novamente por apenas <strong>R$ {VALOR}</strong>?"
-        );
-        await addButtons(
-          ["CONFIRMAR O ACORDO E LIMPAR O NOME"],
-          false,
-          true,
-          true
-        );
-        await addAudioThen("./assets/parabens.mp3", async function () {
-          await botSay("<strong>Acordo confirmado com sucesso!</strong>");
-          return await addButtons(["CONTINUAR"], false, true, true);
-        });
-        await addAudioThen("./assets/pagamento.mp3", async function () {
-          infoCard([
-            { text: "Acordo confirmado: {CODIGO_ACORDO}!", style: "label" },
-            { text: "Beneficiário(a):", style: "label" },
-            { text: "{NOME_COMPLETO}", style: "bold" },
-            { text: "Identificação (CPF):", style: "label" },
-            { text: "{CPF_FORMATADO}", style: "bold" },
-            { text: "Quitação de todas as dívidas em ativo no CPF.", style: "value" },
-            { text: "895 Pontos no score.", style: "bold" },
-            { text: "Valor da proposta: R$ {VALOR}", style: "label" },
-          ]);
-          return await addButtons(
-            ["CONTINUAR PARA O PAGAMENTO"],
-            false,
-            true,
-            true
-          );
-        });
-        await addAudioThen("./assets/aviso.mp3", async function () {
-          await botSay(
-            "<strong><em>Atenção!</em></strong> <em>Oferta Válida Apenas para hoje.</em>"
-          );
-          return await botSay(
-            "<em>Clique no botão abaixo para ser redirecionado ao pagamento</em>"
-          );
-        });
-
-        await sleep(600);
-        var finRow = document.createElement("div");
-        finRow.style.marginLeft = "37px";
-        finRow.style.marginBottom = "8px";
-        var finBtn = document.createElement("button");
-        finBtn.className = "btn-link-final";
-        finBtn.textContent = "REALIZAR PAGAMENTO DO ACORDO E LIMPAR MEU NOME";
-        finBtn.onclick = function () {
-          finRow.remove();
-          redirecionarCheckout();
-        };
-        finRow.appendChild(finBtn);
-        msgs.appendChild(finRow);
-        scroll();
-      }
-
-      window.addEventListener("load", function () {
-        try {
-          setTimeout(startFlow, 400);
-        } catch (e) {
-          console.error("Erro no startFlow:", e);
-          addSystem("❌ Erro: " + e.message);
-        }
       });
     </script>
-
-    <!-- Bootstrap 5 Bundle (JS) -->
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/tracker.js" async="" defer=""></script>
 
     <style>
       /* ====== Ajustes locais para o chat (convive com Bootstrap) ====== */
@@ -1186,5 +352,1025 @@
         }
       }
     </style>
-  
-</body></html>
+    <style>
+  /* Botões com contorno */
+  .chat-btn {
+    background: #FFFFFF !important;
+    border-color: #E6007E !important;
+    color: #E6007E !important;
+  }
+
+  .chat-btn:hover {
+    background: #FCE7F3 !important;
+  }
+
+  /* Botões preenchidos e respostas do usuário */
+  .chat-btn.solid,
+  .bubble-user {
+    background: #E6007E !important;
+    border-color: #E6007E !important;
+    color: #FFFFFF !important;
+  }
+
+  .chat-btn.solid:hover {
+    background: #A8005C !important;
+    border-color: #A8005C !important;
+  }
+
+  /* Valores dos cartões informativos */
+  .bubble-info-card .ic-value {
+    color: #E6007E !important;
+  }
+
+  /* Rodapé desta etapa */
+  .site-footer {
+    background: #E6007E !important;
+    border-color: #E6007E !important;
+    color: #FFFFFF !important;
+  }
+
+  .site-footer .gv,
+  .site-footer .gv-sub,
+  .site-footer .gv-copy {
+    background: transparent !important;
+    color: #FFFFFF !important;
+  }
+</style>
+
+  </head>
+  <body>
+    <div class="page-chat d-flex flex-column">
+      <!-- Header -->
+      <header class="chat-header d-flex align-items-center justify-content-between flex-shrink-0">
+        <button class="btn-user d-inline-flex align-items-center gap-2 border-0">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+          </svg>
+          <span id="nomeUsuario">Usuário</span>
+        </button>
+      </header>
+
+      <!-- Atendente -->
+      <div class="attendant-strip d-flex align-items-center flex-shrink-0">
+        <img src="images/leticia.webp" alt="Fernanda O." width="38" height="38" decoding="async">
+        <div>
+          <div class="att-nome">Fernanda O.</div>
+          <div class="att-cargo">Atendente do Programa Experian</div>
+        </div>
+      </div>
+
+      <!-- Feed -->
+      <div class="chat-msgs flex-grow-1 overflow-auto" id="msgs"></div>
+
+      <!-- Footer -->
+      <footer class="site-footer flex-shrink-0">
+        <div class="gv"></div>
+        <div class="gv-sub">
+          Todo o conteúdo deste site está publicado sob a licença
+        </div>
+        <div class="gv-copy">
+          Sistema de Renegociação — Todos os direitos reservados
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // ================================================================
+      // CONFIGURAÇÕES CENTRALIZADAS
+      // ================================================================
+      const CONFIG = {
+        CHECKOUT_URL: "https://checkout.pagamentofacilitado.top/VCCL1O8SD8CW",
+        GOOGLE_CONVERSION_ID: "AW-641098165",
+        GOOGLE_CONVERSION_LABEL: "oQT4CMzGn-McELXD2bEC",
+        // FACEBOOK_PIXEL_ID: "SEU_PIXEL_ID_AQUI",
+        VALOR_PIX: 71.92,
+      };
+
+      function resolveHomeUrl() {
+        var path = window.location.pathname || "";
+        return /\/pt3(?:\/(?:index\.html)?)?$/i.test(path)
+          ? new URL(path.replace(/\/pt3(?:\/(?:index\.html)?)?$/i, "/index.html"), window.location.href).href
+          : new URL("../index.html", window.location.href).href;
+      }
+
+      function paramsFromUrl() {
+        var p = new URLSearchParams(window.location.search);
+        return {
+          nome: p.get("name") || p.get("nome") || "",
+          cpf: p.get("document") || p.get("cpf") || "",
+          nasc: p.get("nasc") || "",
+          email: p.get("email") || "cliente@brasil.com",
+        };
+      }
+
+      function formatCPF(cpf) {
+        var d = String(cpf || "").replace(/\D/g, "").slice(0, 11);
+        if (d.length <= 3) return d;
+        if (d.length <= 6) return d.slice(0, 3) + "." + d.slice(3);
+        if (d.length <= 9)
+          return d.slice(0, 3) + "." + d.slice(3, 6) + "." + d.slice(6);
+        return (
+          d.slice(0, 3) + "." + d.slice(3, 6) + "." + d.slice(6, 9) + "-" + d.slice(9)
+        );
+      }
+
+      function formatData(data) {
+        if (!data || data.length < 10) return data;
+        var m = String(data).match(/(\d{4})-(\d{2})-(\d{2})/);
+        if (m) return m[3] + "/" + m[2] + "/" + m[1];
+        return data;
+      }
+
+      var u = paramsFromUrl();
+      var storage = {};
+      try {
+        storage.nome = localStorage.getItem("site.nome") || "";
+        storage.cpf = localStorage.getItem("site.cpf") || "";
+        storage.nasc = localStorage.getItem("site.nasc") || "";
+      } catch (_) {}
+
+      var NOME = u.nome || storage.nome || "Usuário";
+      var NOME_COMPLETO = NOME;
+      var CPF = u.cpf || storage.cpf || "";
+      var CPF_FORMATADO = formatCPF(CPF);
+      var NASC = u.nasc || storage.nasc || "";
+
+      function codeFromCPF(cpf) {
+        var d = String(cpf || "").replace(/\D/g, "");
+        var h = 5381;
+        for (var i = 0; i < d.length; i++) h = (h * 33 + d.charCodeAt(i)) >>> 0;
+        var s = h.toString(36).toUpperCase().padStart(8, "X");
+        return (
+          s.slice(0, 5) + "-" + s.slice(5, 9) + "-" + s.slice(9, 13) + "-" + s.slice(13, 17)
+        ).slice(0, 17);
+      }
+      var CODIGO_ACORDO = codeFromCPF(CPF);
+      var AVATAR = "images/leticia.webp";
+      var preloadedAssets = {};
+
+      function preloadMedia(src, type) {
+        if (!src || preloadedAssets[src]) return;
+        preloadedAssets[src] = true;
+        try {
+          if (type === "audio") {
+            var a = new Audio();
+            a.preload = "auto";
+            a.src = src;
+          } else if (type === "video") {
+            var v = document.createElement("video");
+            v.preload = "auto";
+            v.muted = true;
+            v.src = src;
+          } else {
+            var img = new Image();
+            img.src = src;
+          }
+        } catch (_) {}
+      }
+
+      try {
+        var el = document.getElementById("nomeUsuario");
+        if (el) el.textContent = NOME.split(" ")[0] || "Usuário";
+      } catch (_) {}
+
+      var msgs = document.getElementById("msgs");
+      var currentAudio = null;
+
+      function tag(t) {
+        return (t || "")
+          .replace(/\{NOME\}/g, NOME)
+          .replace(/\{NOME_COMPLETO\}/g, NOME_COMPLETO)
+          .replace(/\{CPF\}/g, CPF)
+          .replace(/\{CPF_FORMATADO\}/g, CPF_FORMATADO)
+          .replace(/\{NASC\}/g, NASC)
+          .replace(/\{CODIGO_ACORDO\}/g, CODIGO_ACORDO)
+          .replace(/\{VALOR\}/g, CONFIG.VALOR_PIX.toFixed(2).replace(".", ","));
+      }
+
+      var scroll = function () {
+        setTimeout(function () {
+          msgs.scrollTop = msgs.scrollHeight;
+        }, 60);
+      };
+      var sleep = function (ms) {
+        return new Promise(function (r) {
+          setTimeout(r, ms);
+        });
+      };
+
+      function dispararVendaGoogle(transactionId) {
+        if (typeof gtag === "function") {
+          gtag("event", "conversion", {
+            send_to: CONFIG.GOOGLE_CONVERSION_ID + "/" + CONFIG.GOOGLE_CONVERSION_LABEL,
+            value: CONFIG.VALOR_PIX,
+            currency: "BRL",
+            transaction_id: transactionId || CODIGO_ACORDO,
+          });
+          console.log("📊 Google Ads conversion sent - ID:", transactionId || CODIGO_ACORDO);
+        } else {
+          console.warn("⚠️ gtag not available.");
+        }
+      }
+
+      function dispararVendaFacebook(transactionId) {
+        if (typeof fbq === "function" && CONFIG.FACEBOOK_PIXEL_ID) {
+          fbq("track", "Purchase", {
+            value: CONFIG.VALOR_PIX,
+            currency: "BRL",
+            transaction_id: transactionId || CODIGO_ACORDO,
+          });
+        } else if (!CONFIG.FACEBOOK_PIXEL_ID) {
+          console.log("ℹ️ Facebook Pixel não configurado.");
+        }
+      }
+
+      function dispararVenda(transactionId) {
+        dispararVendaGoogle(transactionId);
+        dispararVendaFacebook(transactionId);
+      }
+
+      function redirecionarCheckout() {
+        var url = CONFIG.CHECKOUT_URL;
+        var params = new URLSearchParams();
+        params.append("name", NOME_COMPLETO);
+        params.append("document", CPF_FORMATADO);
+        params.append("email", "cliente@brasil.com");
+        dispararVenda(CODIGO_ACORDO);
+        window.location.href = url + "?" + params.toString();
+      }
+
+      function addTyping() {
+        removeTyping();
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        row.id = "typing-row";
+        row.innerHTML =
+          '<img class="avatar" src="' + AVATAR +
+          '"><div class="typing"><span></span><span></span><span></span></div>';
+        msgs.appendChild(row);
+        scroll();
+      }
+      function removeTyping() {
+        var el = document.getElementById("typing-row");
+        if (el) el.remove();
+      }
+
+      function botRow(inner) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        row.innerHTML = '<img class="avatar" src="' + AVATAR + '">' + inner;
+        msgs.appendChild(row);
+        scroll();
+        return row;
+      }
+
+      function addUser(text) {
+        var row = document.createElement("div");
+        row.className = "msg-row user d-flex align-items-end";
+        row.innerHTML = '<div class="bubble-user">' + text + "</div>";
+        msgs.appendChild(row);
+        scroll();
+      }
+
+      function addSystem(text) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        row.innerHTML =
+          '<div style="width:30px;margin-right:7px;flex-shrink:0"></div><div class="bubble-system">' +
+          tag(text) + "</div>";
+        msgs.appendChild(row);
+        scroll();
+      }
+
+      function addImage(src) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        row.innerHTML =
+          '<img class="avatar" src="' + AVATAR +
+          '" alt="" width="30" height="30" decoding="async"><div style="flex:1"><img src="' + src +
+          '" decoding="async" style="max-width:100%;border-radius:8px;margin-top:8px"></div>';
+        msgs.appendChild(row);
+        scroll();
+      }
+
+      function addVideo(src) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        row.innerHTML =
+          '<img class="avatar" src="' + AVATAR +
+          '"><div style="flex:1"><video height="400" controls style="border-radius:8px;margin-top:8px;width:auto;max-width:100%"><source src="' +
+          src + '" type="video/mp4"></video></div>';
+        msgs.appendChild(row);
+        scroll();
+      }
+
+      function addVideoAutoplay(src) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+        var videoContainer = document.createElement("div");
+        videoContainer.style.flex = "1";
+        videoContainer.style.position = "relative";
+        videoContainer.style.display = "inline-block";
+        videoContainer.style.width = "100%";
+        videoContainer.style.maxWidth = "290px";
+        videoContainer.style.marginTop = "8px";
+        videoContainer.style.borderRadius = "10px";
+        videoContainer.style.overflow = "hidden";
+        videoContainer.style.backgroundColor = "#141418";
+
+        var video = document.createElement("video");
+        video.src = src;
+        video.poster = "./assets/video15-poster.webp";
+        video.preload = "auto";
+        video.autoplay = true;
+        video.playsInline = true;
+        video.muted = false;
+        video.style.width = "100%";
+        video.style.height = "auto";
+        video.style.aspectRatio = "272 / 360";
+        video.style.display = "block";
+        video.style.objectFit = "cover";
+        video.setAttribute("autoplay", "");
+        video.setAttribute("playsinline", "");
+        video.setAttribute("webkit-playsinline", "");
+        video.setAttribute("x5-playsinline", "");
+        video.setAttribute("preload", "auto");
+
+        var controls = document.createElement("div");
+        controls.style.position = "absolute";
+        controls.style.bottom = "10px";
+        controls.style.left = "10px";
+        controls.style.right = "10px";
+        controls.style.display = "flex";
+        controls.style.alignItems = "center";
+        controls.style.justifyContent = "space-between";
+        controls.style.gap = "8px";
+        controls.style.zIndex = "10";
+
+        var playPauseBtn = document.createElement("button");
+        playPauseBtn.type = "button";
+        playPauseBtn.setAttribute("aria-label", "Reproduzir ou pausar vídeo");
+        playPauseBtn.style.width = "46px";
+        playPauseBtn.style.height = "46px";
+        playPauseBtn.style.borderRadius = "50%";
+        playPauseBtn.style.backgroundColor = "#E6007E";
+        playPauseBtn.style.border = "none";
+        playPauseBtn.style.cursor = "pointer";
+        playPauseBtn.style.display = "flex";
+        playPauseBtn.style.alignItems = "center";
+        playPauseBtn.style.justifyContent = "center";
+        playPauseBtn.style.flexShrink = "0";
+        playPauseBtn.style.color = "#fff";
+        playPauseBtn.style.boxShadow = "0 2px 8px rgba(0,0,0,0.28)";
+
+        var unmuteBtn = document.createElement("button");
+        unmuteBtn.type = "button";
+        unmuteBtn.innerHTML =
+          '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg><span>Ativar som</span>';
+        unmuteBtn.style.display = "none";
+        unmuteBtn.style.alignItems = "center";
+        unmuteBtn.style.gap = "6px";
+        unmuteBtn.style.padding = "9px 14px";
+        unmuteBtn.style.borderRadius = "999px";
+        unmuteBtn.style.border = "1px solid rgba(255,255,255,0.28)";
+        unmuteBtn.style.backgroundColor = "rgba(17, 24, 39, 0.84)";
+        unmuteBtn.style.color = "#fff";
+        unmuteBtn.style.fontSize = "12.5px";
+        unmuteBtn.style.fontWeight = "600";
+        unmuteBtn.style.cursor = "pointer";
+        unmuteBtn.style.boxShadow = "0 2px 10px rgba(0,0,0,0.28)";
+
+        var pauseSvg =
+          '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+        var playSvg =
+          '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+
+        var isPlaying = false;
+        playPauseBtn.innerHTML = playSvg;
+
+        function syncUi() {
+          isPlaying = !video.paused && !video.ended;
+          playPauseBtn.innerHTML = isPlaying ? pauseSvg : playSvg;
+          unmuteBtn.style.display = video.muted ? "inline-flex" : "none";
+        }
+
+        function playMutedFallback() {
+          video.muted = true;
+          video.defaultMuted = true;
+          video.setAttribute("muted", "");
+          var p = video.play();
+          if (p !== undefined) {
+            p.then(syncUi).catch(syncUi);
+          } else {
+            syncUi();
+          }
+        }
+
+        function attemptPlay(allowMutedFallback) {
+          var playPromise = video.play();
+          if (playPromise !== undefined) {
+            playPromise
+              .then(syncUi)
+              .catch(function (e) {
+                if (allowMutedFallback && !video.muted) {
+                  playMutedFallback();
+                } else {
+                  console.log("Play failed, needs user interaction:", e);
+                  syncUi();
+                }
+              });
+          } else {
+            syncUi();
+          }
+        }
+
+        function unmuteVideo() {
+          video.muted = false;
+          video.defaultMuted = false;
+          video.removeAttribute("muted");
+          if (video.currentTime < 3.5) {
+            try { video.currentTime = 0; } catch (_) {}
+          }
+          if (video.paused) {
+            attemptPlay(false);
+          } else {
+            syncUi();
+          }
+        }
+
+        video.addEventListener("play", syncUi);
+        video.addEventListener("pause", syncUi);
+        video.addEventListener("ended", syncUi);
+        video.addEventListener("volumechange", syncUi);
+
+        unmuteBtn.onclick = function (e) {
+          e.stopPropagation();
+          unmuteVideo();
+        };
+
+        playPauseBtn.onclick = function (e) {
+          e.stopPropagation();
+          if (!video.paused) {
+            video.pause();
+            syncUi();
+          } else {
+            video.muted = false;
+            video.removeAttribute("muted");
+            attemptPlay(true);
+          }
+        };
+
+        videoContainer.onclick = function () {
+          if (video.muted) {
+            unmuteVideo();
+          } else if (video.paused) {
+            attemptPlay(false);
+          }
+        };
+
+        controls.appendChild(playPauseBtn);
+        controls.appendChild(unmuteBtn);
+        videoContainer.appendChild(video);
+        videoContainer.appendChild(controls);
+
+        row.innerHTML = '<img class="avatar" src="' + AVATAR + '" alt="" width="30" height="30" decoding="async">';
+        row.appendChild(videoContainer);
+        msgs.appendChild(row);
+        scroll();
+
+        attemptPlay(true);
+        setTimeout(function () {
+          if (video.paused) {
+            playMutedFallback();
+          }
+        }, 450);
+
+        return video;
+      }
+
+      function addAudio(src) {
+        var row = document.createElement("div");
+        row.className = "msg-row d-flex align-items-end";
+
+        if (currentAudio) {
+          try {
+            currentAudio.pause();
+            currentAudio.currentTime = 0;
+            currentAudio.src = "";
+            currentAudio.load();
+          } catch (e) {}
+        }
+
+        var audio = document.createElement("audio");
+        audio.src = src;
+        audio.preload = "auto";
+        audio.autoplay = true;
+        audio.controls = false;
+        currentAudio = audio;
+
+        var audioBlocked = false;
+
+        audio.oncanplaythrough = function () {
+          var playPromise = audio.play();
+          if (playPromise !== undefined) {
+            playPromise.catch(function (e) {
+              console.log("Audio autoplay blocked:", e);
+              audioBlocked = true;
+              isPlaying = false;
+              playBtn.innerHTML = audioPlaySvg;
+            });
+          }
+        };
+
+        var audioDiv = document.createElement("div");
+        audioDiv.style.backgroundColor = "#F5F5F5";
+        audioDiv.style.borderRadius = "12px";
+        audioDiv.style.padding = "12px";
+        audioDiv.style.width = "280px";
+        audioDiv.style.display = "flex";
+        audioDiv.style.alignItems = "center";
+        audioDiv.style.gap = "12px";
+
+        var playBtn = document.createElement("button");
+        playBtn.style.width = "52px";
+        playBtn.style.height = "52px";
+        playBtn.style.borderRadius = "50%";
+        playBtn.style.backgroundColor = "#E6007E";
+        playBtn.style.border = "none";
+        playBtn.style.cursor = "pointer";
+        playBtn.style.display = "flex";
+        playBtn.style.alignItems = "center";
+        playBtn.style.justifyContent = "center";
+        playBtn.style.flexShrink = "0";
+        playBtn.style.color = "#fff";
+        playBtn.style.fontSize = "0";
+        playBtn.style.boxShadow = "0 2px 8px rgba(0,0,0,0.2)";
+
+        var audioPlaySvg =
+          '<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+        var audioPauseSvg =
+          '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+        playBtn.innerHTML = audioPauseSvg;
+
+        var contentDiv = document.createElement("div");
+        contentDiv.style.flex = "1";
+        contentDiv.style.display = "flex";
+        contentDiv.style.flexDirection = "column";
+        contentDiv.style.gap = "6px";
+
+        var progressBar = document.createElement("div");
+        progressBar.style.height = "4px";
+        progressBar.style.backgroundColor = "#D3D3D3";
+        progressBar.style.borderRadius = "2px";
+        progressBar.style.cursor = "pointer";
+        progressBar.style.width = "100%";
+        progressBar.style.position = "relative";
+
+        var progressFill = document.createElement("div");
+        progressFill.style.height = "100%";
+        progressFill.style.backgroundColor = "#E6007E";
+        progressFill.style.borderRadius = "2px";
+        progressFill.style.width = "0%";
+        progressBar.appendChild(progressFill);
+
+        var timeDiv = document.createElement("div");
+        timeDiv.style.fontSize = "13px";
+        timeDiv.style.color = "#666";
+        timeDiv.style.fontWeight = "500";
+        timeDiv.style.textContent = "0:00 / 0:17";
+
+        var isPlaying = true;
+
+        setTimeout(function () {
+          var playPromise = audio.play();
+          if (playPromise !== undefined) {
+            playPromise.catch(function (e) {
+              console.log("Audio autoplay:", e);
+              audioBlocked = true;
+              isPlaying = false;
+              playBtn.innerHTML = audioPlaySvg;
+            });
+          }
+        }, 200);
+
+        playBtn.onclick = function () {
+          if (isPlaying) {
+            audio.pause();
+            playBtn.innerHTML = audioPlaySvg;
+            isPlaying = false;
+          } else {
+            audio.play().then(function () {
+              audioBlocked = false;
+              playBtn.innerHTML = audioPauseSvg;
+              isPlaying = true;
+            }).catch(function () {});
+          }
+        };
+
+        audio.onended = function () {
+          playBtn.innerHTML = audioPlaySvg;
+          isPlaying = false;
+          progressFill.style.width = "0%";
+        };
+
+        audio.onloadedmetadata = function () {
+          var mins = Math.floor(audio.duration / 60);
+          var secs = Math.floor(audio.duration % 60);
+          var durStr = (secs < 10 ? "0" : "") + secs;
+          timeDiv.textContent = "0:00 / " + mins + ":" + durStr;
+        };
+
+        audio.ontimeupdate = function () {
+          var percent = (audio.currentTime / audio.duration) * 100;
+          progressFill.style.width = percent + "%";
+
+          var mins = Math.floor(audio.currentTime / 60);
+          var secs = Math.floor(audio.currentTime % 60);
+          var currentStr = (secs < 10 ? "0" : "") + secs;
+          var totalMins = Math.floor(audio.duration / 60);
+          var totalSecs = Math.floor(audio.duration % 60);
+          var totalStr = (totalSecs < 10 ? "0" : "") + totalSecs;
+          timeDiv.textContent =
+            mins + ":" + currentStr + " / " + totalMins + ":" + totalStr;
+        };
+
+        progressBar.onclick = function (e) {
+          var rect = progressBar.getBoundingClientRect();
+          var percent = (e.clientX - rect.left) / rect.width;
+          audio.currentTime = percent * audio.duration;
+        };
+
+        contentDiv.appendChild(progressBar);
+        contentDiv.appendChild(timeDiv);
+
+        audioDiv.appendChild(playBtn);
+        audioDiv.appendChild(contentDiv);
+
+        row.innerHTML = '<img class="avatar" src="' + AVATAR + '">';
+        var wrapper = document.createElement("div");
+        wrapper.style.flex = "1";
+        wrapper.appendChild(audioDiv);
+        row.appendChild(wrapper);
+        msgs.appendChild(row);
+        scroll();
+      }
+
+      function addAudioThen(audioSrc, onAction) {
+        addAudio(audioSrc);
+        return new Promise(function (resolve) {
+          var audio = currentAudio;
+          var actionExecuted = false;
+          var checkInterval = null;
+
+          function triggerAction() {
+            if (actionExecuted) return;
+            actionExecuted = true;
+            if (checkInterval) clearInterval(checkInterval);
+            onAction().then(resolve).catch(resolve);
+          }
+
+          function setupMonitoring() {
+            var duration = audio.duration;
+            if (duration && duration > 0) {
+              var executeAt = Math.max(0, duration - 2.2);
+
+              checkInterval = setInterval(function () {
+                if (audio.currentTime >= executeAt && !actionExecuted) {
+                  triggerAction();
+                }
+              }, 120);
+
+              audio.addEventListener("ended", triggerAction);
+            }
+          }
+
+          if (audio.readyState >= 1) {
+            setupMonitoring();
+          } else {
+            audio.addEventListener("loadedmetadata", setupMonitoring);
+          }
+
+          setTimeout(function () {
+            if (!actionExecuted && audio.paused && audio.currentTime === 0) {
+              triggerAction();
+            }
+          }, 2600);
+
+          setTimeout(triggerAction, 90000);
+        });
+      }
+
+      function addAudioWithButton(audioSrc, buttonText) {
+        return addAudioThen(audioSrc, function () {
+          return addButtons([buttonText], false, true, true);
+        });
+      }
+
+      function infoCard(lines) {
+        var html = '<div class="bubble-info-card">';
+        lines.forEach(function (l) {
+          html +=
+            '<div class="' +
+            ({ label: "ic-label", value: "ic-value", bold: "ic-bold" }[l.style] ||
+              "ic-label") +
+            '">' +
+            tag(l.text) +
+            "</div>";
+        });
+        html += "</div>";
+        botRow(html);
+      }
+
+      function addButtons(options, wide, solid, right) {
+        return new Promise(function (resolve) {
+          var wrap = document.createElement("div");
+          wrap.style.marginBottom = "8px";
+          if (right) {
+            wrap.style.display = "flex";
+            wrap.style.justifyContent = "flex-end";
+          } else {
+            wrap.style.marginLeft = "37px";
+          }
+          var row = document.createElement("div");
+          row.className = wide ? "btn-row" : "btn-row row-inline";
+          options.forEach(function (opt) {
+            var btn = document.createElement("button");
+            btn.className =
+              "chat-btn" +
+              (wide ? " wide solid" : "") +
+              (!wide && solid ? " solid" : "");
+            btn.textContent = opt;
+            btn.onclick = function () {
+              wrap.remove();
+              addUser(opt);
+              resolve(opt);
+            };
+            row.appendChild(btn);
+          });
+          wrap.appendChild(row);
+          msgs.appendChild(wrap);
+          scroll();
+        });
+      }
+
+      function waitForVideoIntro(video) {
+        return new Promise(function (resolve) {
+          var done = false;
+          var timer = null;
+          function finish() {
+            if (done) return;
+            done = true;
+            if (timer) clearTimeout(timer);
+            resolve();
+          }
+          if (video) {
+            video.addEventListener("ended", finish);
+            video.addEventListener("timeupdate", function () {
+              if (video.duration && video.currentTime >= Math.max(0, video.duration - 1.4)) {
+                finish();
+              }
+            });
+            setTimeout(function () {
+              if (!done && video.paused && video.currentTime === 0) {
+                finish();
+              }
+            }, 4500);
+          }
+          timer = setTimeout(finish, 18000);
+        });
+      }
+
+      var flowStarted = false;
+      async function startFlow() {
+        if (flowStarted) return;
+        flowStarted = true;
+        if (!NOME || !CPF) {
+          addSystem(
+            "<em><strong>(Dados incompletos. Redirecionando para o início...)</strong></em>"
+          );
+          setTimeout(function () {
+            window.location.href = resolveHomeUrl();
+          }, 1500);
+          return;
+        }
+
+        preloadMedia("./assets/video15.mp4", "video");
+        preloadMedia("images/empresas.webp", "image");
+        addImage("./assets/image1.webp");
+        await botSay(
+          "Olá {NOME_COMPLETO}, esse é um canal oficial para limpar seu nome <strong></strong> e do <strong>Serasa Experian</strong> os seus dados estão seguros conosco. 🔒"
+        );
+        await botSay(
+          "Aguarde em alguns instantes, um de nossos atendentes entrará na conversa..",
+          500
+        );
+        var introVideo = addVideoAutoplay("./assets/video15.mp4");
+        addSystem("<em><strong>(Atendente Fernanda entrou na conversa..)</strong></em> 💬");
+
+        await waitForVideoIntro(introVideo);
+
+        var confirmWrap = document.createElement("div");
+        confirmWrap.style.marginLeft = "37px";
+        confirmWrap.style.marginBottom = "8px";
+        var cCard = document.createElement("div");
+        cCard.className = "confirm-card";
+        cCard.innerHTML =
+          '<span class="confirm-title">Para continuar, confirme seus dados:</span>' +
+          "<strong>Nome:</strong><span>" + NOME_COMPLETO + "</span>" +
+          "<strong>CPF:</strong><span>" + CPF_FORMATADO + "</span>" +
+          (NASC
+            ? "<strong>Data de Nascimento:</strong><span>" + formatData(NASC) + "</span>"
+            : "");
+        var btnsConfirm = document.createElement("div");
+        btnsConfirm.className = "confirm-btns";
+        ["Sim, está correto.", "Não sou eu"].forEach(function (label) {
+          var btn = document.createElement("button");
+          btn.className =
+            "chat-btn" + (label.indexOf("Sim") === 0 ? " solid" : "");
+          btn.textContent = label;
+          btn.onclick = function () {
+            btnsConfirm.remove();
+            addUser(label);
+            if (label.indexOf("Sim") === 0) continueFlow();
+            else {
+              setTimeout(async function () {
+                await botSay(
+                  "Por favor, acesse o site com o seu CPF para prosseguir."
+                );
+                setTimeout(function () {
+                  window.location.href = resolveHomeUrl();
+                }, 1500);
+              }, 600);
+            }
+          };
+          btnsConfirm.appendChild(btn);
+        });
+        confirmWrap.appendChild(cCard);
+        confirmWrap.appendChild(btnsConfirm);
+        msgs.appendChild(confirmWrap);
+        scroll();
+      }
+
+      async function botSay(html, customPauseMs) {
+        var rendered = tag(html);
+        var plainLen = rendered.replace(/<[^>]*>/g, "").trim().length;
+        var typingMs = Math.min(1750, Math.max(520, 360 + plainLen * 13));
+        var pauseMs =
+          customPauseMs !== undefined
+            ? customPauseMs
+            : Math.min(920, Math.max(360, 240 + plainLen * 6));
+        addTyping();
+        await sleep(typingMs);
+        removeTyping();
+        botRow('<div class="bubble-bot">' + rendered + "</div>");
+        await sleep(pauseMs);
+      }
+
+      async function continueFlow() {
+        await sleep(300);
+        preloadMedia("./assets/Desktop2026.mp3", "audio");
+        await botSay("Obrigada!", 350);
+        await botSay("Aguarde... Entrando em sua conta e olhando seu score", 650);
+        await botSay("<strong>Login efetuado com sucesso!</strong>", 450);
+        await botSay(
+          "<strong>{NOME_COMPLETO}</strong><br>Seja bem vindo(a) a sua conta Serasa",
+          500
+        );
+        await botSay("Negocie dívidas com as seguintes empresas:", 350);
+        addImage("images/empresas.webp");
+
+        await addButtons(["CONTINUAR"], false, true, true);
+        preloadMedia("./assets/score.webp", "image");
+        await addAudioWithButton("./assets/Desktop2026.mp3", "SIM! QUERO NEGOCIAR");
+
+        await botSay(
+          "<em>Por favor, aguarde analisarmos a situação do seu CPF em nosso sistema..</em>",
+          750
+        );
+        await botSay("<em>Consultando..</em>", 1100);
+        await botSay("<strong>Análise concluída!</strong>", 450);
+        await botSay(
+          "Identificamos <strong>4 dívidas ativas</strong> no sistema. Os valores variam entre <strong>R$ 1.728,74 a R$ 5.278,23</strong> de dívida <strong>em seu CPF.</strong>",
+          650
+        );
+
+        infoCard([
+          { text: "Situação para CPF:", style: "label" },
+          { text: "{CPF_FORMATADO}", style: "value" },
+          { text: "NEGATIVADO.", style: "bold" },
+        ]);
+        await sleep(550);
+
+        await botSay(
+          "Segundo nossos registros, seu SCORE é considerado muito baixo <strong>(alto risco para crédito):</strong>",
+          400
+        );
+        addImage("./assets/score.webp");
+        await sleep(500);
+        await botSay(
+          "Você deseja verificar se existe algum acordo com desconto disponível para você?",
+          300
+        );
+        preloadMedia("./assets/buscaacordo.mp3", "audio");
+        await addButtons(["BUSCAR ACORDO"], false, true, true);
+
+        await botSay(
+          "<em>Por favor, aguarde enquanto nosso sistema verifica se existem acordos disponíveis para você...</em>",
+          900
+        );
+        await botSay("<strong>Acordo encontrado!</strong>", 450);
+        infoCard([
+          { text: "1 (um) acordo foi encontrado para:", style: "bold" },
+          { text: "{NOME_COMPLETO}", style: "value" },
+          { text: "CPF: {CPF_FORMATADO}", style: "value" },
+        ]);
+        await sleep(450);
+        await addButtons(["VER ACORDO"], false, true, true);
+        preloadMedia("./assets/parabens.mp3", "audio");
+        await addAudioThen("./assets/buscaacordo.mp3", async function () {
+          await botSay(
+            "Parabéns <strong>{NOME_COMPLETO}!</strong><br><br>Pode comemorar! Encontramos um <strong>SUPER ACORDO DE 99% DE DESCONTO</strong> para você!"
+          );
+          return Promise.resolve();
+        });
+        await botSay(
+          "<em>Acessando o acordo <strong>{CODIGO_ACORDO}</strong>...</em>",
+          600
+        );
+        await botSay(
+          "Informações do acordo <strong><em>{CODIGO_ACORDO}</em></strong> para ({NOME_COMPLETO})<br><br>(CPF: {CPF_FORMATADO})"
+        );
+        await botSay(
+          "O contrato atual é válido apenas para o titular: <strong>{NOME_COMPLETO}</strong> portador(a) do CPF: <strong>{CPF_FORMATADO}</strong>"
+        );
+        await botSay(
+          "Você gostaria de realizar o seu acordo com <strong>99% DE DESCONTO</strong> para quitar <strong>todas</strong> as suas dívidas e ter seu nome limpo novamente por apenas <strong>R$ {VALOR}</strong>?",
+          350
+        );
+        await addButtons(
+          ["CONFIRMAR O ACORDO E LIMPAR O NOME"],
+          false,
+          true,
+          true
+        );
+        preloadMedia("./assets/pagamento.mp3", "audio");
+        await addAudioThen("./assets/parabens.mp3", async function () {
+          await botSay("<strong>Acordo confirmado com sucesso!</strong>", 350);
+          return await addButtons(["CONTINUAR"], false, true, true);
+        });
+        preloadMedia("./assets/aviso.mp3", "audio");
+        await addAudioThen("./assets/pagamento.mp3", async function () {
+          infoCard([
+            { text: "Acordo confirmado: {CODIGO_ACORDO}!", style: "label" },
+            { text: "Beneficiário(a):", style: "label" },
+            { text: "{NOME_COMPLETO}", style: "bold" },
+            { text: "Identificação (CPF):", style: "label" },
+            { text: "{CPF_FORMATADO}", style: "bold" },
+            { text: "Quitação de todas as dívidas em ativo no CPF.", style: "value" },
+            { text: "895 Pontos no score.", style: "bold" },
+            { text: "Valor da proposta: R$ {VALOR}", style: "label" },
+          ]);
+          await sleep(450);
+          return await addButtons(
+            ["CONTINUAR PARA O PAGAMENTO"],
+            false,
+            true,
+            true
+          );
+        });
+        await addAudioThen("./assets/aviso.mp3", async function () {
+          await botSay(
+            "<strong><em>Atenção!</em></strong> <em>Oferta Válida Apenas para hoje.</em>",
+            450
+          );
+          return await botSay(
+            "<em>Clique no botão abaixo para ser redirecionado ao pagamento</em>",
+            300
+          );
+        });
+
+        await sleep(400);
+        var finRow = document.createElement("div");
+        finRow.style.marginLeft = "37px";
+        finRow.style.marginBottom = "8px";
+        var finBtn = document.createElement("button");
+        finBtn.className = "btn-link-final";
+        finBtn.textContent = "REALIZAR PAGAMENTO DO ACORDO E LIMPAR MEU NOME";
+        finBtn.onclick = function () {
+          finRow.remove();
+          redirecionarCheckout();
+        };
+        finRow.appendChild(finBtn);
+        msgs.appendChild(finRow);
+        scroll();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", function () {
+          setTimeout(startFlow, 150);
+        });
+      } else {
+        setTimeout(startFlow, 150);
+      }
+    </script>
+  </body></html>
